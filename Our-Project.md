@@ -1,4 +1,3 @@
-# Our Project 
 ## Our Goals
 - Produce a functioning full stack application
 - Learn React
