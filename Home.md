@@ -2,7 +2,7 @@
 This is a Chingu Build to Learn project.
 
 ## Our Project
-What it’s for, who its users are, what technology will be used
+[What it’s for, who its users are, what technology will be used](https://github.com/chingu-voyage4/Bears-Team-19/wiki/Our-Project)
 
 ## Our Workflow
 * how we communicate as a team
@@ -18,6 +18,6 @@ What it’s for, who its users are, what technology will be used
 * how to deploy
 
 ## Our Progress
-    * date of end of project
-    * meetings: agenda, decisions, actions
-    * milestones added as we reach them
+* date of end of project
+* meetings: agenda, decisions, actions
+* milestones added as we reach them
