@@ -30,7 +30,7 @@ pulled into this branch must be tested and undergo peer review as part of the PR
 Only updated from PR's from the development branch for release. This
 branch always reflects the current production release.
 
-### The Workflow
+## The Workflow
 
 ![Git Workflow](https://github.com/Chingu-cohorts/voyage-wiki/blob/development/images/Git%20Workflow.png)
 
