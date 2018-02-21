@@ -10,7 +10,12 @@
 - Database: SQL-based
 
 ## Our Project
-still under discussion
+
+**Description**: We will write a full stack app that allows developers to advertise for collaborators for open source projects. Collaborators could either be people having the same skill set and interests (e.g. machine learning, games...) or people having specific skills that the advertiser lacks (e.g. web design, back-end...). People looking for a project to contribute to will be able to browse the list of projects on offer and get in contact with the advertiser.
+
+**Our users**: developers looking for collaborators for open-source projects
+
+**Value**: allow developers interested in the same projects or technologies to find each other and start working together
 
 ## Our Tools and Workflow
 ### Communication
