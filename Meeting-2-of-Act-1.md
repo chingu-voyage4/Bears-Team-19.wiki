@@ -3,7 +3,7 @@ Date:  22 Feb 2018
 
 ## Process and workflow
 * Review selected project
-* Review/Set Goals, vision and schedule
+* Review/set goals, vision and schedule
   * *look into how other teams have done this*
 * Decide communication workflow
     * frequency of team stand-ups (meetings)
