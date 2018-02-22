@@ -3,8 +3,9 @@ Date:  22 Feb 2018
 
 ## Process and workflow
 * Review selected project
-* Review/set goals, vision and schedule
-  * *look into how other teams have done this*
+* Define goals and vision
+    * examples of what other teams have done
+        * https://github.com/faahim/Geckos-Team-3/wiki/Goals-and-Expectations
 * Decide communication workflow
     * frequency of team stand-ups (meetings)
     * how do we communicate & ask for help/advice between stand-ups?
