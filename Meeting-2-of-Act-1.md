@@ -16,7 +16,7 @@ Date:  22 Feb 2018
     * Agile board: We have a [Waffle board](https://waffle.io/chingu-voyage4/Bears-Team-19/join)
     * style guide: [Airbnb](https://github.com/airbnb/javascript/)?
     * Linter: [ESLint](https://eslint.org)?
-    * Unit testing: [Jest](https://facebook.github.io/jest/)? (comes with create-react-app, no or little set up)
+    * Unit testing: [Jest](https://facebook.github.io/jest/)? (included with `create-react-app`, no or little set up)
 * Refine the stack
     * CSS: do we use Bootstrap? SASS? other?
     * Hosting: what are the free options? How do they affect the RDMS we choose?
