@@ -18,6 +18,11 @@ This is a Chingu Build to Learn project.
 * how to deploy
 
 ## Our Progress
-* date of end of project
-* meetings: agenda, decisions, actions
-* milestones added as we reach them
+Target completion date: 15 April 2018
+
+### Meetings
+agendas, decisions, actions
+* [Meeting 2 of Act 1](https://github.com/chingu-voyage4/Bears-Team-19/wiki/Meeting-2-of-Act-1)
+
+### Milestones
+will be added when they are identified
