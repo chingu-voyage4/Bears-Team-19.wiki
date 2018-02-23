@@ -74,4 +74,32 @@ https://www.heroku.com/free
     * how to use the development tools
 
 # Meeting Notes
-To be written after the meeting
+## Workflow
+### Communication
+- We will have a meeting on Mondays in the afternoon or evening to plan the week's sprint.
+- We will do a standup on Slack every two or three days
+- We agreed to run Discord in audio chat mode (with the mic muted) while we program in order to be reactive to each other's requests. We will review if it was helpful.
+
+### Development tools
+We agreed to use Airbnb's style guide, ESLint for listing and Jest for testing.
+
+### Stack
+* CSS: We will use Flexbox for responsive design, not Bootstrap. We will use SASS.
+* Hosting: Heroku seems the most likely choice
+* Database: Guido suggested to use SQLite but it is not available on Heroku for [technical reasons](https://devcenter.heroku.com/articles/sqlite3). We need to investigate whether PostgreSQL and JawsDB run on Mac.
+[PostgreSQL does](https://www.postgresql.org/download/macosx/). Technically it might be simpler to just use Heroku's PostgreSQL rather than use a third-party database.
+
+## Minimum Viable Product:
+- Features have been identified and have since been defined as issues on the team's Waffle board.
+- We now need to agree which ones are absolutely necessary. They will form the MVP.
+
+## User Interface:
+Guido and Burak agreed that we need to start designing the user interface. All team members are to propose a basic design in wireframe form.
+
+## Actions
+- Set up a recurring meeting on Monday afternoon: *Sylvie*
+- Do a Standup on Slack every other day: *Burak, Guido, Sylvie*
+- Run Discord in audio mode when working on the project: *Burak, Guido, Sylvie*
+- Update list of tools in the Wiki with links: *Sylvie*
+- Organise voting on features: *Sylvie*
+- Design wireframe for user interface: *Burak, Guido, Sylvie*
