@@ -11,9 +11,10 @@
 **Value**: allow developers interested in the same projects or technologies to find each other and start working together
 
 ## The Stack
-- Front-end: React
-- Back-end: Node.js, probably with Express
+- Front-end: React, SASS, Flexbox
+- Back-end: Node.js, Express
 - Database: SQL-based
+- Hosting: Heroku
 
 ## Our Tools and Workflow
 ### Communication
@@ -23,11 +24,13 @@ Discord:  "Always-on" communication tool. Leave it on mute while you work then u
 
 Google Hangouts: for screen sharing and pair programming
 
-### Code sharing and versioning
-GitHub/git
+### Development
+- Code sharing and versioning: GitHub/git
+- Linter: [ESLint](https://eslint.org)
+- Unit Testing: [Jest](https://facebook.github.io/jest/)
 
 ### Project Management and Issue Tracking
-Waffle.io
+[Waffle.io](https://waffle.io/chingu-voyage4/Bears-Team-19)
 
 
 ## The MVP
