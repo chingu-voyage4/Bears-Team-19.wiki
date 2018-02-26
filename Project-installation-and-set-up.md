@@ -24,8 +24,53 @@ This step downloads all the node modules listed in `package.json` under `depende
 
 Now you can create a new branch and start coding.
 
+## How to run the apps
+You need to run two node apps, one for React and one for Express. You will need two terminals for this, each running a node app.
+
+These instructions assume that you have created and checked out a working branch.
+
+### How to run the Express app
+Open a terminal on your computer, `cd` to the repository.
+
+To run the app in normal mode:
+
+`npm start`
+
+To run the app in debug mode:
+- On Mac or Linux:
+
+`DEBUG=bears-team-19:* npm start`
+
+- On Windows:
+
+`set DEBUG=bears-team-19:* & npm start`
+
+TO DO:
+- We should probably set up scripts for the debug options so we don't have to type the whole thing all the time, e.g. `startm` and `startw`.
+
+Either way this runs the Express app on port 3001. You can check what it does on your browser:
+
+http://localhost:3001 for the root of the app. Currently it just displays "Welcome to Express".
+
+http://localhost:3001/api/authors for the demo of the API. You should see JSON code representing an array of objects, one per team member.
+
+### How to run the React app
+From the repo folder, cd to the `client` folder.
+
+`npm start`
+
+It starts the server and loads the React app in your browser on port 3000 (http://localhost:3000/).
+
+It is configured (in `client/package.json`) to access the Express app on port 3001 and therefore can use its API locally.
+
+### How to stop running an app server
+Ctrl-C is the standard way of stopping a program in the terminal. Press Ctrl and C together.
+
+### Note
+You can also run the servers in the background, without blocking a terminal. We might want to look into this in the future.
+
 ## How to update the repo
-Before starting work on a new branch, you should pull the latest version from GitHub.
+If you have already downloaded the repo in the past, before starting work on a new branch you should pull the latest version from GitHub so you start from the latest version of `development`.
 
 ### 1. Check out the development branch
 
