@@ -7,12 +7,12 @@ This is a Chingu Build to Learn project.
 ## Our Workflow
 * how we communicate as a team
 * how we keep track of issues and maintain the Waffle board
-* [how to set up the development environment](https://github.com/chingu-voyage4/Bears-Team-19/wiki/How-to-set-up-the-development-environment)
 * how we ensure code quality
     * style guide
     * TDD guide
 * process for development
-    * how to install and set up the project locally
+    * [how to set up the development environment](https://github.com/chingu-voyage4/Bears-Team-19/wiki/How-to-set-up-the-development-environment)
+    * [how to install and set up the project locally](https://github.com/chingu-voyage4/Bears-Team-19/wiki/Project-installation-and-set-up)
     * how to run the linter and the test tools
     * how to work with git
 * how to deploy
