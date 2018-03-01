@@ -34,3 +34,35 @@ The Chingu guidelines say we need to do:
     - This is to reflect on how the sprint went so we can improve the process: We assess the unfinished tasks, determine why they were not finished, discuss how to apply the lessons learned to the next sprint, review if our workflow works for us, make cards for new ideas.
 
 We need to decide when we do all these reviews, and how (face-to-face, Slack, audio).
+
+# Meetings Notes
+## Sprint Planning
+### Features chosen for Sprint 1:
+- Welcome a new user to the site (landing page)
+- Browse Projects
+
+### Tasks
+#### Tasks for the Welcome feature:
+- update the wireframe with a button for accessing the Browse Project page
+- create the landing page with React
+
+#### Tasks for the Browse Project feature:
+- create a wireframe for the user interface
+- create the front-end with React
+- write the back-end API (endpoint: api/projects)
+- implement storage into a database (Sprint 2)
+
+Guido proposed to use MongoDB instead of a relational database. The choice of the database will require some research.
+It was agreed to postpone that part until the next sprint and that the back-end would return a hard-coded list of projects in the meantime.
+
+### Sprint 2
+Features identified for Sprint 2 (or to be included in Sprint 1 if we finish early):
+- Browse Project (database task)
+- Register
+
+## Sprint Meetings
+It was agreed that we would have:
+- a 15 min Stand-up meeting on Slack on Wednesday
+- a 15 min Progress meeting on Slack on Friday
+- a Code Review meeting on Saturday
+- a Sprint review on Sunday
