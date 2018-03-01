@@ -2,7 +2,8 @@
 This is a Chingu Build to Learn project.
 
 ## Our Project
-[What it’s for, who its users are, what technology will be used](https://github.com/chingu-voyage4/Bears-Team-19/wiki/Our-Project)
+- [Overview](https://github.com/chingu-voyage4/Bears-Team-19/wiki/Our-Project)
+- [User Interface](https://github.com/chingu-voyage4/Bears-Team-19/wiki/User-Interface)
 
 ## Our Workflow
 * how we communicate as a team
