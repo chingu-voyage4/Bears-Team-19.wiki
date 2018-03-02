@@ -1,8 +1,14 @@
+# Routes
+- Welcome (landing page): `/`
+- Browse Projects: `/projects`
+- Register: `/register`
+- Log in: `/login`
+
 # Wireframes
 ## Welcome
 [[/images/welcome.jpg|Welcome page wireframe]]
 
-## Browse Products
+## Browse Projects
 *Coming soon*
 
 ## Register
@@ -10,4 +16,3 @@
 
 ## Log in
 [[/images/welcome.jpg|Login page wireframe]]
-
