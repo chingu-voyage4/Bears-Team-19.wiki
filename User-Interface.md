@@ -12,7 +12,7 @@
 *Coming soon*
 
 ## Register
-[[/images/welcome.jpg|Register page wireframe]]
+[[/images/register.jpg|Register page wireframe]]
 
 ## Log in
-[[/images/welcome.jpg|Login page wireframe]]
+[[/images/login.jpg|Login page wireframe]]
