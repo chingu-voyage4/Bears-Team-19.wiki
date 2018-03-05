@@ -2,6 +2,8 @@
 Date: 5 March 2018
 
 ## Sprint 1 Review
+https://github.com/Chingu-cohorts/pmrok/wiki/Voyage-Roadmap#6completed-sprint-review
+
 *Goal*: Go over the sprint and reflect on the experience gained.
 
 *Steps*:
@@ -14,6 +16,8 @@ Date: 5 March 2018
 - Discuss any new ideas that stemmed from completing the tasks. Create notes or cards to keep these ideas handy for the future.
 
 ## Sprint 2 Planning
+https://github.com/Chingu-cohorts/pmrok/wiki/Voyage-Roadmap#plan-the-sprint
+
 Like last time we will:
 - Choose features to include in sprint 2
 - Break them down into individual tasks
