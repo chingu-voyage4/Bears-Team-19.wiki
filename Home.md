@@ -25,7 +25,8 @@ Target completion date: 15 April 2018
 ### Meetings
 agendas, decisions, actions
 * [Meeting 2 of Act 1](https://github.com/chingu-voyage4/Bears-Team-19/wiki/Meeting-2-of-Act-1)
-* [Sprint 1 Planning Meeting](https://github.com/chingu-voyage4/Bears-Team-19/wiki/Act-2-Sprint-1:-Sprint-Planning-Meeting)
+* [Sprint 1 Planning Meeting](https://github.com/chingu-voyage4/Bears-Team-19/wiki/Sprint-1-Planning-Meeting)
+* [Sprint 2 Planning Meeting](https://github.com/chingu-voyage4/Bears-Team-19/wiki/Sprint-2-Planning-Meeting)
 
 ### Milestones
 will be added when they are identified
