@@ -9,7 +9,9 @@
 [[/images/welcome.jpg|Welcome page wireframe]]
 
 ## Browse Projects
-*Coming soon*
+[[/images/projects-mobile.jpg|Projects page wireframe for mobile]]
+
+[[/images/projects-desktop.jpg|Projects page wireframe for desktop]]
 
 ## Register
 [[/images/register.jpg|Register page wireframe]]
