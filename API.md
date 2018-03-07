@@ -12,7 +12,16 @@ For now the only format supported will be JSON.
 - `/api/users/:id`
 
 ## Data
-TBD
+Proposed structure for user:
+- `displayName`: string
+- `name`: string
+- `stack`: array of strings, similar to keywords in project
+- `dateCreated`: date the account was created, read-only
+- `projectsOwned`: array of projects they created
+- `projectsJoined`: array of projects they joined as a team member
+- `email`: string in email format
+- `github`: string in url format?
+- `dateFormat`: preferred format for displaying dates (do we need this?)
 
 ## HTTP requests
 ### `/api/users`
