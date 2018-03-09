@@ -13,6 +13,10 @@
 
 [[/images/projects-desktop.jpg|Projects page wireframe for desktop]]
 
+### Future improvements:
+- Add a link to repo (when it exists) - requires modifying the Projects API.
+- When we implement "Contact a project owner" (issue #4), a Contact button should be added to each project.
+
 ## Register
 [[/images/register.jpg|Register page wireframe]]
 
