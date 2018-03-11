@@ -14,7 +14,7 @@ This is a Chingu Build to Learn project.
     * TDD guide
 * process for development
     * [how to set up the development environment](https://github.com/chingu-voyage4/Bears-Team-19/wiki/How-to-set-up-the-development-environment)
-    * [how to install and set up the project locally](https://github.com/chingu-voyage4/Bears-Team-19/wiki/Project-installation-and-set-up)
+    * [how to install and run the project locally](https://github.com/chingu-voyage4/Bears-Team-19/wiki/How-to-install-and-run-the-project-locally)
     * [how to pull and merge `development` into your working branch](https://github.com/chingu-voyage4/Bears-Team-19/wiki/How-to-pull-and-merge-'development'-into-your-working-branch)
     * how to run the linter and the test tools
     * how to work with git
