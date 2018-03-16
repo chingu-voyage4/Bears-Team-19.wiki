@@ -53,12 +53,19 @@ Similarly this step installs all the client dependencies into its own `node_modu
 # How to run the apps
 Strictly speaking, to run the app, you only need two programs, the client and the server. However we also have development utilities that also need to be running: the linter, the CSS builder and the test runner.
 
-## 1. Run ESLint for the server
+## 1. Run the checks
+### 1.1. Run ESLint for the server
 The linter needs to be run manually when you save files from the Express app.
 ```
 npm run lint
 ```
 It checks the javascript syntax and the style rules from the Airbnb standard. Errors should be fixed (or at least discussed with the team) before doing a PR.
+
+### 1.2. Run Tests
+The tests also need to be run manually when test files for the Express app are changed.
+```
+npm test
+```
 
 ## 2. Run the server
 In a separate terminal, in `Bears-Team-19`:
