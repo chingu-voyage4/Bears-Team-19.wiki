@@ -25,16 +25,25 @@ Proposed structure for user:
 
 ## HTTP requests
 ### `/api/users`
-GET: get the list of all users. Is it needed?
+POST: create a user (register)
+
+#### Not needed
+GET: get the list of all users - not needed
+
+PUT: bulk update of users - not needed
+
+DELETE: delete all users - not needed
 
 ### `/api/users/:id`
-GET: get a user's details
+GET: get a specific user's details
 
-POST: add a user
+#### Possible future work
+PUT: update a specific user
 
-PUT: update a user
+DELETE: delete a specific user
 
-DELETE: delete a user - do we need this?
+#### Not needed
+POST
 
 # Projects API
 ## Endpoints
@@ -47,18 +56,28 @@ Structure of a project:
 - `author`: should identify the user who created it
 - `keywords`: array of strings
 - `description`: text
+- `repository`: text (url)
 
 ## HTTP requests
 ### `/api/projects`
 
 GET: get a list of all projects
 
+POST: create a new project
+
+#### Not needed
+PUT: bulk update of projects - not needed
+
+DELETE: delete all projects - not needed
+
 ### `/api/projects/:id`
 
-GET: get a project
+GET: get a specific project
 
-POST: add a project
+#### Future work
+PUT: update a specific project
 
-PUT: update a project
+DELETE: delete a specific project
 
-DELETE: delete a project
+#### Not needed
+POST
