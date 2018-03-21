@@ -12,14 +12,16 @@ A three level hierarchy of branches is created through which changes are promote
 They are individual branches created by each developer when they are working on changes and bug fixes. 
 
 The convention we will use to name branches is the following:
-_type_/_number_-_description_
-for example `feature/12-login`
+_type_/#_number_-_description_
+for example `feature/#12-login`
 
 _type_ represents the type of branch and should be one of the four following options: `bug`, `feature`, `refactor` and `style`.
 
-_number_ is the number identifying the issue. The issue numbers are displayed with a # in GitHub (e.g. #12) but not in Waffle. Don't include the # in the branch name, it has been known to cause problems with Waffle.
+_number_ is the number identifying the issue. The issue numbers are displayed with a # in GitHub (e.g. #12) but not in Waffle. **Update**: Include the # in the branch name, Waffle doesn't seem to like it when it's not there.
 
 _description_ should be a short description as a reminder of the purpose of the branch.
+
+See [Working with Waffle](https://github.com/chingu-voyage4/Bears-Team-19/wiki/Working-with-Waffle.io#naming-branches) for more information on naming branches.
 
 ### `development` Branch
 Reflects the candidate code for the next release. 
